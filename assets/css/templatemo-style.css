@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900");
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    overflow-x: hidden;
+}
+
+/* WORK SECTION */
+
+.work-only {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+
+    background: url("../images/page-bg.jpg")
+        no-repeat center center fixed;
+
+    background-size: cover;
+}
+
+/* CARD WRAPPER */
+
+.work-card-wrap {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+/* CARD */
+
+.isotope-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.isotope-item {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding-bottom: 30px;
+}
+
+/* IMAGE */
+
+.isotope-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+
+/* ORIGINAL ANIMATION */
+
+figure.snip1321 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    perspective: 50em;
+    margin: 0;
+}
+
+figure.snip1321 * {
+    box-sizing: padding-box;
+    transition: all 0.2s ease-out;
+}
+
+figure.snip1321 figcaption {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    right: 20px;
+
+    opacity: 0;
+    z-index: 1;
+}
+
+figure.snip1321 h4 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+
+    color: #232323;
+    font-size: 26px;
+}
+
+figure.snip1321 span {
+    display: block;
+
+    font-size: 14px;
+    font-style: italic;
+
+    color: #7a7a7a;
+}
+
+figure.snip1321 i {
+    position: relative !important;
+
+    width: 40px;
+    height: 40px;
+
+    display: inline-block;
+
+    text-align: center;
+    line-height: 40px;
+
+    font-size: 18px;
+
+    background-color: #041257;
+    color: #fff;
+
+    border-radius: 5px;
+}
+
+figure.snip1321:after {
+    content: "";
+
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+
+    background-color: #cdeeb8;
+
+    opacity: 0;
+
+    transform: rotateX(-90deg);
+    transform-origin: 50% 50%;
+
+    transition: all 0.4s ease-in-out;
+}
+
+figure.snip1321:hover figcaption {
+    transform: translateY(-50%);
+    opacity: 1;
+    transition-delay: 0.2s;
+}
+
+figure.snip1321:hover:after {
+    transform: rotateX(0);
+    opacity: 0.9;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .work-only {
+        padding: 25px 15px;
+    }
+
+    .work-card-wrap {
+        max-width: 100%;
+    }
+
+}
